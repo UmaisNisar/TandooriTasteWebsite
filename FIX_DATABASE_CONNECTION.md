@@ -9,7 +9,7 @@ The error shows: `Can't reach database server at db.irmgycjvcqmrfairlzut.supabas
 Your connection string should look like this (with your actual password):
 
 ```
-postgresql://postgres:YOUR_ACTUAL_PASSWORD@db.irmgycjvcqmrfairlzut.supabase.co:5432/postgres?sslmode=require
+postgresql://postgres:[YOUR-PASSWORD]@db.irmgycjvcqmrfairlzut.supabase.co:5432/postgres?sslmode=require
 ```
 
 **Important:**
@@ -30,7 +30,7 @@ postgresql://postgres:YOUR_ACTUAL_PASSWORD@db.irmgycjvcqmrfairlzut.supabase.co:5
 
 Your connection string should be:
 ```
-postgresql://postgres:PASSWORD@db.irmgycjvcqmrfairlzut.supabase.co:5432/postgres?sslmode=require
+postgresql://postgres:[YOUR-PASSWORD]@db.irmgycjvcqmrfairlzut.supabase.co:5432/postgres?sslmode=require
 ```
 
 Where `PASSWORD` is your actual Supabase database password.
@@ -54,7 +54,7 @@ For better performance on Vercel, use Supabase's connection pooling:
 3. Copy the **"Connection string"** (not the direct one)
 4. It will look like:
    ```
-   postgresql://postgres.irmgycjvcqmrfairlzut:PASSWORD@aws-0-us-east-1.pooler.supabase.com:6543/postgres?sslmode=require
+   postgresql://postgres.irmgycjvcqmrfairlzut:[YOUR-PASSWORD]@aws-0-us-east-1.pooler.supabase.com:6543/postgres?sslmode=require
    ```
 5. Use this connection string in Vercel instead
 
@@ -121,12 +121,12 @@ For better performance on Vercel, use Supabase's connection pooling:
 
 **Direct Connection (Port 5432):**
 ```
-postgresql://postgres:your_password_here@db.irmgycjvcqmrfairlzut.supabase.co:5432/postgres?sslmode=require
+postgresql://postgres:[YOUR-PASSWORD]@db.irmgycjvcqmrfairlzut.supabase.co:5432/postgres?sslmode=require
 ```
 
 **Connection Pooling (Port 6543 - Recommended):**
 ```
-postgresql://postgres.irmgycjvcqmrfairlzut:your_password_here@aws-0-us-east-1.pooler.supabase.com:6543/postgres?sslmode=require
+postgresql://postgres.irmgycjvcqmrfairlzut:[YOUR-PASSWORD]@aws-0-us-east-1.pooler.supabase.com:6543/postgres?sslmode=require
 ```
 
 Replace `your_password_here` with your actual Supabase database password!

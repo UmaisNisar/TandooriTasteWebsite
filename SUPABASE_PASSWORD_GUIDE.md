@@ -33,12 +33,12 @@ Supabase also provides a connection pooling URL that might work differently. But
 
 1. **Replace `[YOUR_PASSWORD]` in your connection string:**
    ```
-   postgresql://postgres:YOUR_ACTUAL_PASSWORD@db.irmgycjvcqmrfairlzut.supabase.co:5432/postgres
+   postgresql://postgres:[YOUR-PASSWORD]@db.irmgycjvcqmrfairlzut.supabase.co:5432/postgres
    ```
 
 2. **Add SSL parameter (required for Supabase):**
    ```
-   postgresql://postgres:YOUR_ACTUAL_PASSWORD@db.irmgycjvcqmrfairlzut.supabase.co:5432/postgres?sslmode=require
+   postgresql://postgres:[YOUR-PASSWORD]@db.irmgycjvcqmrfairlzut.supabase.co:5432/postgres?sslmode=require
    ```
 
 3. **Update in Vercel:**
@@ -50,7 +50,7 @@ Supabase also provides a connection pooling URL that might work differently. But
    - You can test locally first if you want:
      ```bash
      # Create .env.local file
-     DATABASE_URL="postgresql://postgres:YOUR_PASSWORD@db.irmgycjvcqmrfairlzut.supabase.co:5432/postgres?sslmode=require"
+     DATABASE_URL="postgresql://postgres:[YOUR-PASSWORD]@db.irmgycjvcqmrfairlzut.supabase.co:5432/postgres?sslmode=require"
      
      # Test connection
      npx prisma db pull
@@ -64,7 +64,7 @@ Supabase also provides a connection pooling URL that might work differently. But
 2. ✅ Settings → Database
 3. ✅ Reset Database Password (if needed)
 4. ✅ Copy the password
-5. ✅ Update connection string: `postgresql://postgres:YOUR_PASSWORD@db.irmgycjvcqmrfairlzut.supabase.co:5432/postgres?sslmode=require`
+5. ✅ Update connection string: `postgresql://postgres:[YOUR-PASSWORD]@db.irmgycjvcqmrfairlzut.supabase.co:5432/postgres?sslmode=require`
 6. ✅ Add to Vercel Environment Variables
 7. ✅ Deploy!
 

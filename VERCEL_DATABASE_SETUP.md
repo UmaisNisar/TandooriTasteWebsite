@@ -19,7 +19,7 @@ You have two options:
 
 #### Option A: Direct Connection (Current)
 ```
-postgresql://postgres:mHcGcaiKx120znhr@db.irmgycjvcqmrfairlzut.supabase.co:5432/postgres?sslmode=require
+postgresql://postgres:[YOUR-PASSWORD]@db.irmgycjvcqmrfairlzut.supabase.co:5432/postgres?sslmode=require
 ```
 
 #### Option B: Connection Pooler (Recommended for Serverless/Vercel)
@@ -30,7 +30,7 @@ postgresql://postgres:mHcGcaiKx120znhr@db.irmgycjvcqmrfairlzut.supabase.co:5432/
 5. Copy the **"Connection string"** (port 6543)
 6. It will look like:
    ```
-   postgresql://postgres.irmgycjvcqmrfairlzut:mHcGcaiKx120znhr@aws-0-us-east-1.pooler.supabase.com:6543/postgres?sslmode=require
+   postgresql://postgres.irmgycjvcqmrfairlzut:[YOUR-PASSWORD]@aws-0-us-east-1.pooler.supabase.com:6543/postgres?sslmode=require
    ```
 
 **Why use the pooler?**
@@ -98,14 +98,14 @@ If your password has special characters like `@`, `#`, `%`, etc., you need to UR
 
 Example:
 ```
-postgresql://postgres:my%40password@db.irmgycjvcqmrfairlzut.supabase.co:5432/postgres?sslmode=require
+postgresql://postgres:[YOUR-PASSWORD]@db.irmgycjvcqmrfairlzut.supabase.co:5432/postgres?sslmode=require
 ```
 
 ## Your Current Connection String
 
 Based on what you provided:
 ```
-postgresql://postgres:mHcGcaiKx120znhr@db.irmgycjvcqmrfairlzut.supabase.co:5432/postgres?sslmode=require
+postgresql://postgres:[YOUR-PASSWORD]@db.irmgycjvcqmrfairlzut.supabase.co:5432/postgres?sslmode=require
 ```
 
 This format is **correct**. The issue is likely that it's not set in Vercel environment variables.
